@@ -475,12 +475,12 @@
   - Nothing reads: WordListUnused, TileSetUnused, BluesPaletteUnused, SpriteField4DataUnused (sprite record
     field +4 points into it but the code drops the field), TeamRecordUnused (licensed names), HighBitMasksUnused,
     SampleListTailUnused. Named from their form; what they were for is not known.
-  - The SPA lists (bank $C4, 59 of them) carry 94S names (SPAgpoke / SPAgcover from GoalieUpdateState, which is
+  - The SPA lists (bank $C4, 59 of them) carry the same names as 94S (SPAgoaliepoke / SPAgokneehold from GoalieUpdateState, which is
     94S assgoalie's code) except the two wall lists. Those are SPAwallin / SPAwallout from their users: 95 plays one
     sequence for every direction, forward going into the bench or penalty box, reversed coming out, and neither
     94S's nor 95 Genesis's left / right users match. The lists are dw rows as in 94S (.d0-.d7 direction labels, the
     flag, then SPFgroup+n / time pairs). The code's SPA immediates read #SPAname&$FFFF, range bounds stay numbers
-    as in 94S. `SPAonetimef` / `SPAonetimeb` were renamed from 94S's `SPAonetimerf` / `SPAonetimerb` to match the 95PC retail HOCKEY.EXE debug string table (`onetimef` / `onetimeb` at file offsets 0x10930C / 0x109315; also listed in bcrt2000's 12 May 2025 post on the nhl94.com thread "New NHL95 PC tools for extracting in-game sprites, music, sounds…"). Routine and RAM names such as `PassReceiverOneTimer`, `onetimer`, and `onetimerreq` are unchanged. FrictionFactors has 94S updateplayers' bytes but no 95
+    as in 94S. `SPAonetimef` / `SPAonetimeb` were renamed from 94S's `SPAonetimerf` / `SPAonetimerb` to match the 95PC retail HOCKEY.EXE debug string table (`onetimef` / `onetimeb` at file offsets 0x10930C / 0x109315; also listed in bcrt2000's 12 May 2025 post on the nhl94.com thread "New NHL95 PC tools for extracting in-game sprites, music, sounds…"). Routine and RAM names such as `PassReceiverOneTimer`, `onetimer`, and `onetimerreq` are unchanged. The five leftover goalie lists were renamed to the same 95PC names 94S uses: `SPAgpoke` is `SPAgoaliepoke`, `SPAgcover` is `SPAgokneehold`, `SPAgsprawlr` is `SPAgofallstick`, `SPAgsprawll` is `SPAgofallglove` and `SPAgbutterfly` is `SPAgofallback`; the two-frame group `SPFgbutterfly` is `SPFgofallback` (also used by `SPAgokneehold`). 95S has no `SPAgcover2` / `SPAgoalieknee`. FrictionFactors has 94S updateplayers' bytes but no 95
     reader.
 - No CODE_ labels are left. Code that nothing reaches is named from what it does with an Unused suffix (94S's style,
   as GoalieUnused): SetTasksDoneUnused, SendTextMapPartUnused, TransferQueueStubUnused, FadeStep5Unused,

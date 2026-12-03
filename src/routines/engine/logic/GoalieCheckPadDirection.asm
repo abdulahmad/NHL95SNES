@@ -139,17 +139,17 @@ GoalieUpdateState:					; update goalie animation, puck holding, saves and comput
 	bcs .15
 	lda.w #$005A
 	sta.w pf2aip,x
-	lda.w #SPAgcover&$FFFF
+	lda.w #SPAgokneehold&$FFFF
 	jsl.l SetSPAFromA
 .rtl2:								; return
 	rtl
 .17:								; call vtoa, A = d0
 	jsl.l vtoa
 	lda.b d0
-.18:								; facedir,x = A, pfalock,x = A, A = SPAgpoke&$FFFF, call SetSPAFromA, ...
+.18:								; facedir,x = A, pfalock,x = A, A = SPAgoaliepoke&$FFFF, call SetSPAFromA, ...
 	sta.w facedir,x
 	sta.w pfalock,x
-	lda.w #SPAgpoke&$FFFF
+	lda.w #SPAgoaliepoke&$FFFF
 	jsl.l SetSPAFromA
 	lda.w #$00F0
 	sta.w goaliedivewait,x
