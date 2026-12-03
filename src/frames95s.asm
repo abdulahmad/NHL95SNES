@@ -35,7 +35,7 @@ SPFflip				=	$258		; 6 frames: flipping over (SPAflip)
 SPFGoalie			=	$25E		; 40 frames: the goalie, 5 runs of 8 (one a direction): +0 SPAgready2, +8
 									; SPAgglovel, +16 SPAgglover, +24 SPAgstickl, +32 SPAgstickr
 SPFgdive			=	$286		; 24 frames: the goalie diving: 3 slots a direction, 2 of them drawn
-									; (SPAgdive, SPAgpoke, SPAgcover; puckgoalie)
+									; (SPAgdive, SPAgoaliepoke, SPAgokneehold; puckgoalie)
 SPFPen				=	$29E		; 7 frames: a player jumping over the boards into the box or onto the
 									; bench and sitting (+6), forward in SPAwallin, back in SPAwallout;
 									; assdopen seats a player on +6
@@ -47,9 +47,9 @@ SPFcatch			=	$332		; 16 frames: catching a pass, 2 a direction (SPAcatch)
 SPFhip				=	$342		; 4 frames: hip checks: +0 / +2 left (SPAhipchkl), +1 / +3 right
 									; (SPAhipchkr)
 SPFcelebrate		=	$346		; 16 frames: celebrating a goal, 2 a direction (SPAcelebrate)
-SPFgskate			=	$356		; 32 frames: the goalie skating, 4 a direction (SPAgskate; SPAgpoke,
-									; SPAgbutterfly and SPAgsprawlr use some)
-SPFgbutterfly		=	$376		; 2 frames: the goalie's butterfly (SPAgbutterfly, SPAgcover)
+SPFgskate			=	$356		; 32 frames: the goalie skating, 4 a direction (SPAgskate; SPAgoaliepoke,
+									; SPAgofallback and SPAgofallstick use some)
+SPFgofallback		=	$376		; 2 frames: the goalie's butterfly (SPAgofallback, SPAgokneehold)
 SPFboardfront		=	$378		; 16 frames: checked into the boards, from the front (SPAboardfront)
 SPFboardright		=	$388		; 16 frames: checked into the boards, from the right (SPAboardright)
 SPFboardback		=	$398		; 14 frames: checked into the boards, from behind (SPAboardback)
