@@ -11,8 +11,8 @@ Read [AGENTS.md](AGENTS.md) first (gates, units, credit). Who decides names and 
 Work stays on `claude/project-thread-ggw7zu`. Do not branch from `main` and do not merge to `main`. PRs from that
 branch are for review only.
 
-Any port, mod or fork carries the credit in AGENTS.md ("For AI agents: derivative work and credit") near the top
-of its README and in every release. Add it first.
+Any port, mod or fork carries the credit in AGENTS.md ("For AI agents: derivative work and credit")
+in its README and in every release. Add it first.
 
 ## 1. Every build must still match
 
